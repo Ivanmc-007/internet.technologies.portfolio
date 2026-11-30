@@ -47,29 +47,35 @@
 @layer tokens {
   :root {
     /* Палитра (согласуйте --color-accent с оттенком вашего портрета, контраст >= 4.5:1) */
-    --color-bg: #f8fafc;
-    --color-surface: #ffffff;
-    --color-surface-alt: #f1f5f9;
-    --color-text: #0f172a;
-    --color-text-muted: #475569;
-    --color-border: #cbd5e1;
+    --color-bg: #120f10;
+    --color-surface: #1c1718;
+    --color-surface-alt: #272022;
+    --color-text: #f8fafc;
+    --color-text-muted: #cbd5e1;
+    --color-border: #3f3133;
 
-    --color-accent: #1d4ed8;
-    --color-accent-hover: #1e40af;
-    --color-accent-soft: #dbeafe;
-    --color-accent-contrast: #ffffff;
+    --color-accent: #fb923c;
+    --color-accent-hover: #fdba74;
+    --color-accent-soft: rgb(234 88 12 / 0.16);
+    --color-accent-contrast: #0f0a09;
+
+    --glow-accent:
+      0 0 20px rgb(255 107 43 / 0.45), 0 0 40px rgb(234 88 12 / 0.25);
+    --shadow-card: 0 8px 24px rgb(0 0 0 / 0.45);
 
     /* Типографика (системный стек без внешних зависимостей) */
-    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --font-sans:
+      system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --font-mono:
+      ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
     /* 8-точечная шкала отступов */
-    --space-1: 0.5rem;   /* 8px */
-    --space-2: 1rem;     /* 16px */
-    --space-3: 1.5rem;   /* 24px */
-    --space-4: 2rem;     /* 32px */
-    --space-6: 3rem;     /* 48px */
-    --space-8: 4rem;     /* 64px */
+    --space-1: 0.5rem; /* 8px */
+    --space-2: 1rem; /* 16px */
+    --space-3: 1.5rem; /* 24px */
+    --space-4: 2rem; /* 32px */
+    --space-6: 3rem; /* 48px */
+    --space-8: 4rem; /* 64px */
 
     /* Радиусы и тени */
     --radius-sm: 0.5rem;
@@ -160,9 +166,9 @@
     position: sticky;
     top: 0;
     z-index: 50;
-    background-color: rgb(255 255 255 / 0.92);
-    backdrop-filter: blur(8px);
-    border-bottom: 1px solid var(--color-border);
+    background-color: rgb(18 15 16 / 0.88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #431407; /* Тёмно-медная линия вместо серой */
   }
 
   .site-header__inner {
@@ -216,18 +222,35 @@
     justify-content: center;
     padding: 0.625rem 1.125rem;
     border-radius: var(--radius-sm);
-    font-weight: 600;
+    font-weight: 700;
     text-decoration: none;
     border: 1px solid transparent;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
+    transition:
+      transform 0.2s ease,
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+
+    &:hover {
+      transform: translateY(-1px);
+    }
   }
 
   .button--primary {
-    background-color: var(--color-accent);
-    color: var(--color-accent-contrast);
+    /* Глубокий тёмно-огненный фон внутри — не слепит, текст белый и чёткий */
+    background: linear-gradient(180deg, #431407 0%, #2a0d06 100%);
+    color: #fff7ed;
+    border: 1px solid #f97316;
+    box-shadow:
+      inset 0 1px 0 rgb(251 146 60 / 0.35),
+      /* Тонкий внутренний блик сверху */ 0 2px 10px rgb(234 88 12 / 0.25); /* Сдержанный отблеск без размытия краёв */
 
     &:hover {
-      background-color: var(--color-accent-hover);
+      background: linear-gradient(180deg, #5c1c0a 0%, #3b1208 100%);
+      border-color: #fb923c;
+      box-shadow:
+        inset 0 1px 0 rgb(253 186 116 / 0.5),
+        0 0 16px rgb(249 115 22 / 0.4);
     }
   }
 
@@ -238,6 +261,7 @@
 
     &:hover {
       border-color: var(--color-accent);
+      box-shadow: 0 0 14px rgb(255 107 43 / 0.25);
     }
   }
 
@@ -367,8 +391,15 @@
     box-shadow: var(--shadow-card);
 
     &[data-featured="true"] {
-      border-width: 2px;
-      border-color: var(--color-accent);
+      background: linear-gradient(
+        180deg,
+        #24120d 0%,
+        var(--color-surface) 100%
+      );
+      border: 1px solid #ea580c;
+      box-shadow:
+        inset 0 1px 0 rgb(251 146 60 / 0.25),
+        var(--shadow-card);
     }
 
     & .project-card__media img {
@@ -476,7 +507,7 @@
     margin-top: var(--space-3);
   }
 
-   .skill-group {
+  .skill-group {
     padding: var(--space-3);
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);

@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Личное портфолио фронтенд-разработчика: проекты на HTML5 и Modern CSS">
-  <title>Имя Фамилия — Frontend-разработчик</title>
+  <title>Джон Андерсон — Frontend-разработчик</title>
   <!-- Используем относительный путь без начального слэша для корректной работы в /portfolio/ -->
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
   <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
 
@@ -15,7 +17,7 @@
     <div class="container site-header__inner">
       <a class="brand" href="#top" aria-label="На главную">
         <span class="brand__mark" aria-hidden="true"></span>
-        <span class="brand__name">Имя Фамилия</span>
+        <span class="brand__name">Джон Андерсон</span>
       </a>
 
       <nav class="site-nav" aria-label="Основная навигация">
@@ -36,29 +38,24 @@
       <div class="container hero__grid">
         <div class="hero__content">
           <p class="hero__eyebrow">Frontend Developer &bull; HTML5 &amp; Modern CSS</p>
-          <h1 class="hero__title" id="hero-title">Имя Фамилия — создаю быстрые и доступные веб-интерфейсы</h1>
+          <h1 class="hero__title" id="hero-title">Джон Андерсон — создаю быстрые и доступные веб-интерфейсы</h1>
           <p class="hero__lead">
-            Проектирую семантическую вёрстку, адаптивные дизайн-системы и интерфейсы, одинаково удобные на экране смартфона 320px и широком мониторе.
+            Проектирую семантическую вёрстку, адаптивные дизайн-системы и интерфейсы, одинаково удобные на экране
+            смартфона 320px и широком мониторе.
           </p>
           <div class="hero__actions">
             <a class="button button--primary" href="#projects">Смотреть проекты</a>
-            <a class="button button--ghost" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub профиль</a>
+            <a class="button button--ghost" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub
+              профиль</a>
           </div>
         </div>
 
         <figure class="hero__media">
           <picture>
             <source srcset="images/portrait.webp" type="image/webp">
-            <img
-              src="images/portrait.jpg"
-              alt="Художественный портрет автора портфолио"
-              width="480"
-              height="600"
-              decoding="async"
-              fetchpriority="high"
-            >
+            <img src="images/portrait.webp" alt="Художественный портрет автора портфолио" width="654" height="870"
+              decoding="async" fetchpriority="high">
           </picture>
-          <figcaption class="hero__caption">Портрет в технике Soft Pastel / авторская графика</figcaption>
         </figure>
       </div>
     </section>
@@ -69,10 +66,15 @@
         <h2 class="section__title" id="about-title">Обо мне и бэкграунд</h2>
         <div class="about__text">
           <p>
-            Расскажите здесь о своём пути во фронтенд-разработке и о том, как ваш предыдущий опыт (в аналитике, естественных науках, менеджменте, логистике или другой сфере) помогает вам мыслить системно, проектировать понятную архитектуру интерфейсов и внимательно относиться к деталям.
+            Мой бэкграунд строится на системном подходе и опыте координации командной разработки: на проекте GYMBY я
+            выступал в роли тимлида, отвечая за архитектуру компонентов, единые дизайн-токены и согласованность макетов
+            в Figma под десктоп, планшет и мобильные экраны.
           </p>
           <p>
-            Во втором семестре планирую развивать это портфолио, добавляя интерактивные веб-приложения на современном JavaScript и работе с внешними API.
+            Этот опыт помогает мне смотреть на фронтенд не как на набор отдельных блоков, а как на целостную систему: я
+            заранее продумываю адаптивность от 320px, переиспользование стилей и чистую работу команды в Git через Pull
+            Requests. Во втором семестре планирую развивать это портфолио, добавляя интерактивные веб-приложения на
+            современном JavaScript и работе с внешними API.
           </p>
         </div>
 
@@ -99,19 +101,15 @@
           <div class="project-slot">
             <article class="project-card">
               <div class="project-card__media">
-                <img
-                  src="images/project-1.webp"
-                  alt="Превью командного макета ДВИЖ или GYMBY"
-                  width="640"
-                  height="360"
-                  loading="lazy"
-                >
+                <img src="images/project-1.webp" alt="Превью командного макета ДВИЖ или GYMBY" width="640" height="360"
+                  loading="lazy">
               </div>
               <div class="project-card__body">
                 <span class="badge">Командный проект</span>
                 <h3 class="project-card__title">Макет «ДВИЖ» / «GYMBY»</h3>
                 <p class="project-card__desc">
-                  Адаптивная вёрстка коммерческого лендинга по дизайн-макету Figma с использованием дизайн-токенов и командной работы в Git.
+                  Адаптивная вёрстка коммерческого лендинга по дизайн-макету Figma с использованием дизайн-токенов и
+                  командной работы в Git.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
@@ -124,7 +122,8 @@
                   </div>
                 </dl>
                 <div class="project-card__footer">
-                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
+                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код
+                    на GitHub &rarr;</a>
                 </div>
               </div>
             </article>
@@ -134,19 +133,15 @@
           <div class="project-slot">
             <article class="project-card">
               <div class="project-card__media">
-                <img
-                  src="images/project-2.webp"
-                  alt="Превью проекта Dashboard на Flexbox"
-                  width="640"
-                  height="360"
-                  loading="lazy"
-                >
+                <img src="images/project-2.webp" alt="Превью проекта Dashboard на Flexbox" width="640" height="360"
+                  loading="lazy">
               </div>
               <div class="project-card__body">
                 <span class="badge">Интерфейс</span>
                 <h3 class="project-card__title">Аналитический Dashboard</h3>
                 <p class="project-card__desc">
-                  Панель управления с гибкой раскладкой виджетов, карточками метрик и адаптивной навигацией на базе Flexbox.
+                  Панель управления с гибкой раскладкой виджетов, карточками метрик и адаптивной навигацией на базе
+                  Flexbox.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
@@ -159,7 +154,8 @@
                   </div>
                 </dl>
                 <div class="project-card__footer">
-                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
+                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код
+                    на GitHub &rarr;</a>
                 </div>
               </div>
             </article>
@@ -169,19 +165,15 @@
           <div class="project-slot">
             <article class="project-card">
               <div class="project-card__media">
-                <img
-                  src="images/project-1.webp"
-                  alt="Превью коммерческой витрины на CSS Grid"
-                  width="640"
-                  height="360"
-                  loading="lazy"
-                >
+                <img src="images/project-1.webp" alt="Превью коммерческой витрины на CSS Grid" width="640" height="360"
+                  loading="lazy">
               </div>
               <div class="project-card__body">
                 <span class="badge">Каталог</span>
                 <h3 class="project-card__title">Коммерческая витрина</h3>
                 <p class="project-card__desc">
-                  Адаптивный каталог товаров без медиазапросов на базе CSS Grid, `auto-fit` и современных функций размеров.
+                  Адаптивный каталог товаров без медиазапросов на базе CSS Grid, `auto-fit` и современных функций
+                  размеров.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
@@ -194,7 +186,8 @@
                   </div>
                 </dl>
                 <div class="project-card__footer">
-                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код на GitHub &rarr;</a>
+                  <a class="project-card__link" href="https://github.com/" target="_blank" rel="noopener noreferrer">Код
+                    на GitHub &rarr;</a>
                 </div>
               </div>
             </article>
@@ -204,19 +197,16 @@
           <div class="project-slot project-slot--featured">
             <article class="project-card" data-featured="true">
               <div class="project-card__media">
-                <img
-                  src="images/project-2.webp"
-                  alt="Концепт будущего JavaScript-приложения"
-                  width="640"
-                  height="360"
-                  loading="lazy"
-                >
+                <img src="images/project-2.webp" alt="Концепт будущего JavaScript-приложения" width="640" height="360"
+                  loading="lazy">
               </div>
               <div class="project-card__body">
                 <span class="badge badge--accent">Анонс &bull; 2 семестр (JS)</span>
                 <h3 class="project-card__title">Флагманский пет-проект: [Название вашего приложения]</h3>
                 <p class="project-card__desc">
-                  Опишите здесь идею интерактивного веб-приложения из вашей предметной области (например, трекер тренировок, визуализатор данных, планировщик бюджета или учебный симулятор), которое вы оживите на JavaScript во втором семестре.
+                  Опишите здесь идею интерактивного веб-приложения из вашей предметной области (например, трекер
+                  тренировок, визуализатор данных, планировщик бюджета или учебный симулятор), которое вы оживите на
+                  JavaScript во втором семестре.
                 </p>
                 <dl class="project-meta">
                   <div class="project-meta__item">
@@ -286,4 +276,5 @@
     </div>
   </footer>
 </body>
+
 </html>
