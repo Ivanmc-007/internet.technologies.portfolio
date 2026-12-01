@@ -91,7 +91,7 @@
   html {
     scroll-behavior: smooth;
     /* Отступ сверху при переходе по якорным ссылкам */
-    scroll-padding-top: 10rem;
+    scroll-padding-top: 7.5rem;
   }
 
   @media (min-width: 48rem) {
