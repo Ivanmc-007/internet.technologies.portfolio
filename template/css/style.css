@@ -9,7 +9,6 @@
   }
 
   html {
-    scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
 
@@ -89,6 +88,18 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Отступ сверху при переходе по якорным ссылкам */
+    scroll-padding-top: 7.5rem;
+  }
+
+  @media (min-width: 48rem) {
+    html {
+      scroll-padding-top: 5rem;
+    }
+  }
+
   body {
     font-family: var(--font-sans);
     font-size: 1rem;
@@ -330,12 +341,23 @@
   .about__layout {
     display: grid;
     gap: var(--space-3);
+    container-type: inline-size;
+    container-name: about-section;
   }
 
   .about__text {
     display: grid;
     gap: var(--space-2);
     max-width: 68ch;
+  }
+
+  /* Когда ширина именно этого контейнера достигнет 48rem (768px) */
+  @container about-section (min-width: 48rem) {
+    .about__text {
+      /* Снимаем ограничение одной колонки */
+      max-width: none;
+      grid-template-columns: 1fr 1fr;
+    }
   }
 
   .stress-box {
@@ -454,6 +476,10 @@
       & .project-card__media img {
         height: 100%;
         aspect-ratio: auto;
+      }
+
+      & .project-card__media picture {
+        height: 100%;
       }
     }
   }
