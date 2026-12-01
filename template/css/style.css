@@ -9,9 +9,6 @@
   }
 
   html {
-    scroll-behavior: smooth;
-    /* Отступ сверху при переходе по якорным ссылкам */
-    scroll-padding-top: 5rem;
     -webkit-text-size-adjust: 100%;
   }
 
@@ -91,6 +88,18 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Отступ сверху при переходе по якорным ссылкам */
+    scroll-padding-top: 10rem;
+  }
+
+  @media (min-width: 48rem) {
+    html {
+      scroll-padding-top: 5rem;
+    }
+  }
+
   body {
     font-family: var(--font-sans);
     font-size: 1rem;
@@ -456,6 +465,10 @@
       & .project-card__media img {
         height: 100%;
         aspect-ratio: auto;
+      }
+
+      & .project-card__media picture {
+        height: 100%;
       }
     }
   }

@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Личное портфолио фронтенд-разработчика: проекты на HTML5 и Modern CSS">
-  <title>Джон Андерсон — Frontend-разработчик</title>
+  <title>Иван Ярохович — Frontend-разработчик</title>
   <!-- Используем относительный путь без начального слэша для корректной работы в /portfolio/ -->
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -17,7 +17,7 @@
     <div class="container site-header__inner">
       <a class="brand" href="#top" aria-label="На главную">
         <span class="brand__mark" aria-hidden="true"></span>
-        <span class="brand__name">Джон Андерсон</span>
+        <span class="brand__name">Иван Ярохович</span>
       </a>
 
       <nav class="site-nav" aria-label="Основная навигация">
@@ -38,14 +38,15 @@
       <div class="container hero__grid">
         <div class="hero__content">
           <p class="hero__eyebrow">Frontend Developer &bull; HTML5 &amp; Modern CSS</p>
-          <h1 class="hero__title" id="hero-title">Джон Андерсон — создаю быстрые и доступные веб-интерфейсы</h1>
+          <h1 class="hero__title" id="hero-title">Иван Ярохович — создаю быстрые и доступные веб-интерфейсы</h1>
           <p class="hero__lead">
             Проектирую семантическую вёрстку, адаптивные дизайн-системы и интерфейсы, одинаково удобные на экране
             смартфона 320px и широком мониторе.
           </p>
           <div class="hero__actions">
             <a class="button button--primary" href="#projects">Смотреть проекты</a>
-            <a class="button button--ghost" href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub
+            <a class="button button--ghost" href="https://github.com/Ivanmc-007" target="_blank"
+              rel="noopener noreferrer">GitHub
               профиль</a>
           </div>
         </div>
@@ -53,7 +54,7 @@
         <figure class="hero__media">
           <picture>
             <source srcset="images/portrait.webp" type="image/webp">
-            <img src="images/portrait.webp" alt="Художественный портрет автора портфолио" width="654" height="870"
+            <img src="images/portrait.jpg" alt="Художественный портрет автора портфолио" width="654" height="870"
               decoding="async" fetchpriority="high">
           </picture>
         </figure>
@@ -101,8 +102,11 @@
           <div class="project-slot">
             <article class="project-card">
               <div class="project-card__media">
-                <img src="images/project-1.webp" alt="Превью командного макета GYMBY" width="800" height="444"
-                  loading="lazy">
+                <picture>
+                  <source srcset="images/project-1.webp" type="image/webp">
+                  <img src="images/project-1.jpg" alt="Превью командного макета GYMBY" width="800" height="444"
+                    loading="lazy">
+                </picture>
               </div>
               <div class="project-card__body">
                 <span class="badge">Командный проект &bull; Team Lead</span>
@@ -135,8 +139,12 @@
           <div class="project-slot">
             <article class="project-card">
               <div class="project-card__media">
-                <img src="images/project-2.webp" alt="Превью проекта Dashboard на Flexbox" width="640" height="360"
-                  loading="lazy">
+                <picture>
+                  <source srcset="images/project-2.webp" type="image/webp">
+                  <img src="images/project-2.jpg" alt="Превью проекта Dashboard на Flexbox" width="640" height="360"
+                    loading="lazy">
+                </picture>
+
               </div>
               <div class="project-card__body">
                 <span class="badge">Интерфейс</span>
@@ -168,8 +176,12 @@
           <div class="project-slot">
             <article class="project-card">
               <div class="project-card__media">
-                <img src="images/project-3.webp" alt="Превью коммерческой витрины на CSS Grid" width="800" height="558"
-                  loading="lazy">
+                <picture>
+                  <source srcset="images/project-3.webp" type="image/webp">
+                  <img src="images/project-3.jpg" alt="Превью коммерческой витрины на CSS Grid" width="800" height="558"
+                    loading="lazy">
+                </picture>
+
               </div>
               <div class="project-card__body">
                 <span class="badge">Каталог</span>
@@ -242,15 +254,15 @@
             <h3 class="skill-group__title">Разметка и доступность</h3>
             <ul>
               <li>Семантический HTML5 и структура документа</li>
-              <li>Доступность с клавиатуры (`:focus-visible`, `skip-link`)</li>
-              <li>Адаптивная графика (`&lt;picture&gt;`, `.webp`)</li>
+              <li>Доступность с клавиатуры («:focus-visible», «skip-link»)</li>
+              <li>Адаптивная графика («&lt;picture&gt;», «.webp»)</li>
             </ul>
           </li>
           <li class="skill-group">
             <h3 class="skill-group__title">Современный CSS</h3>
             <ul>
-              <li>Дизайн-токены (`:root`) и каскадные слои (`@layer`)</li>
-              <li>CSS Grid, Flexbox и Container Queries (`@container`)</li>
+              <li>Дизайн-токены («:root») и каскадные слои («@layer»)</li>
+              <li>CSS Grid, Flexbox и Container Queries («@container»)</li>
               <li>Нативная вложенность (CSS Nesting)</li>
             </ul>
           </li>
@@ -274,8 +286,8 @@
         <p class="site-footer__text">Свяжитесь со мной удобным способом:</p>
       </div>
       <ul class="contacts-list">
-        <li><a href="mailto:student@example.com">student@example.com</a></li>
-        <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="mailto:ivan.yarahovich@example.com">ivan.yarahovich@example.com</a></li>
+        <li><a href="https://github.com/Ivanmc-007" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li><a href="https://t.me" target="_blank" rel="noopener noreferrer">Telegram</a></li>
       </ul>
     </div>
