@@ -10,6 +10,8 @@
 
   html {
     scroll-behavior: smooth;
+    /* Отступ сверху при переходе по якорным ссылкам */
+    scroll-padding-top: 5rem;
     -webkit-text-size-adjust: 100%;
   }
 
